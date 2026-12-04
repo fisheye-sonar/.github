@@ -5,8 +5,8 @@ Open-source software for automated fish counting, tracking and length estimation
 **[Website](https://fisheye-sonar.github.io/) · [Desktop](https://fisheye-sonar.github.io/download.html) · [Demo](https://fisheye-sonar.github.io/demo.html) · [Source code](https://github.com/orgs/fisheye-sonar/repositories)**
 
 <p align="center">
-  <img src="https://fisheye-sonar.github.io/assets/homepage-gifs/2018-06-02-JD153_LeftNear_Stratum1_Set1_LN_2018-06-02_170000_03423_03964_crossings-web.gif" alt="FishEye identifying fish in the first sonar sample" height="320">
-  <img src="https://fisheye-sonar.github.io/assets/homepage-gifs/RB_Nusagak_Sonar_Files_2018_RB_2018-08-06_171000_04200_04500_crossings-web.gif" alt="FishEye identifying fish in the second sonar sample" height="320">
+  <img src="https://raw.githubusercontent.com/fisheye-sonar/fisheye-sonar.github.io/main/assets/homepage-gifs/2018-06-02-JD153_LeftNear_Stratum1_Set1_LN_2018-06-02_170000_03423_03964_crossings-web.gif" alt="FishEye identifying fish in the first sonar sample" height="320">
+  <img src="https://raw.githubusercontent.com/fisheye-sonar/fisheye-sonar.github.io/main/assets/homepage-gifs/RB_Nusagak_Sonar_Files_2018_RB_2018-08-06_171000_04200_04500_crossings-web.gif" alt="FishEye identifying fish in the second sonar sample" height="320">
 </p>
 
 ## Our projects
